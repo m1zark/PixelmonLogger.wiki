@@ -1,4 +1,4 @@
-There is only one command here, /pixellogger or its aliases (/pixellog, /plog, /pl) - _pixellogger.admin.logs_
+/pixellogger or its aliases (/pixellog, /plog, /pl) - _pixellogger.admin.logs_
 
 To view logs, simply do /pl view [player_name], which will bring up a list in chat of all actions that user has done, the date they did it, and the Pokemon. You can mouseover the Pokemon to get a breakdown of its full stats.
 
