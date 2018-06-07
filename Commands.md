@@ -6,4 +6,4 @@ If you have the permission, _pixellogger.admin.collect_, you can click on the Po
 
 There are a few optional arguments that you can use to further filter the list. /pl view [player] <pokemon_name> <time_in_days> <action_type>. So if I wanted to see all my logs of every Pikachu I released over the last 3 days I would do /pl view m1zark Pikachu 3 Released. 
 
-/pixellogger reload - reloads the config file.
+/pixellogger reload - _pixellogger.admin.logs_ Reload the config file.
